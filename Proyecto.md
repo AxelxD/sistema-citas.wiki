@@ -1,5 +1,3 @@
-# Proyecto
-
 ## Diagrama de flujo
 (Pega aquí la imagen/diagrama Mermaid del Avance 1 y su explicación.)
 
