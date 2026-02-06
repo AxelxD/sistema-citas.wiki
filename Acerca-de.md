@@ -1,5 +1,3 @@
-# Acerca de
-
 **Sistema de Administración de Citas** es una aplicación de consola desarrollada en **Java 25** que permite:
 - Dar de alta doctores
 - Dar de alta pacientes
