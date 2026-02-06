@@ -1,5 +1,3 @@
-# Guías
-
 ## 1) Configurar el proyecto
 1. Instala JDK 25.
 2. Instala Maven.
